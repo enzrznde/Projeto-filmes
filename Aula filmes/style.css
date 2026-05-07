@@ -1,0 +1,56 @@
+#campoPesquisa {
+  width: 50%;
+  margin-top: 16px; 
+  margin-bottom: 25px;
+  margin-left: 350px;
+  padding: 12px;
+  border: 1px solid #b3b3b3;
+  font-size: 16px;
+  border-radius: 35px;
+  background: url('icon.png') no-repeat 10px center;
+  color: #fff;
+}
+
+.filme {
+  border-radius: 8px;
+  overflow: hidden;
+  width: auto;
+  height: auto;
+  text-align: center;
+}
+
+.filme img {
+  border-radius: 6px;
+}
+
+body {
+  background-color: black;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 40px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.generos {
+  font-size: 20px;
+  text-align: center;
+}
+
+.img {
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 60px;
+  background-color: #ff0000;
+  border-radius: 25px;
+}
+
+p {
+  text-align: center;
+  font-size: 25px;
+}
